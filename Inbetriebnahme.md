@@ -44,3 +44,11 @@ Das Repo (`ssh://borguser@10.17.100.42:22/~/borguser/servername/`) muss jetzt no
 Jedes Unterverzeichnis von `/etc/linuxmuster-borgbackup` kann ein Backupset definieren. Angelegt sind die Sets `system` und `home`. 
 
 Für jedes Set muss die darin enthaltende Datei backup.conf angepasst werden, indem mindestens der Wert der Variblen `DISABLED` auf den Wert `no` geändert wird. Außerdem sollte man einen Blick auf die `excludes.conf` Datei werfen, ob diese den eigenen Vorstellungen entspricht.
+
+## Das erste Backup
+
+Nun kann man -- am besten in einer screen oder tmux Session -- mal das erste Backup laufen lassen:
+
+```linuxmuster-borgbackup -a backup``?
+
+Auf der Konsole kann man den Fortgang des Prozesses mitverfolgen, Dateien, die zu Beginn der Zeile ein `A` haben werden neu hinzugefügt, solche die ein `M` haben wurden seit dem letzten Backup geändert (das sollte beim ersten Backup nicht vorkommen...)
