@@ -38,3 +38,9 @@ Die Datei mit dem Key und das Passwort für das Repo müssen nun an sicherer Ste
 Repo in die Konfiguration eintragen
 
 Das Repo (`ssh://borguser@10.17.100.42:22/~/borguser/servername/`) muss jetzt noch in der Datei `/etc/linuxmuster-borgbackup/common.conf` als `REPOSITORY` eingetragen werden.
+
+## Backupsets definieren
+
+Jedes Unterverzeichnis von `/etc/linuxmuster-borgbackup` kann ein Backupset definieren. Angelegt sind die Sets `system` und `home`. 
+
+Für jedes Set muss die darin enthaltende Datei backup.conf angepasst werden, indem mindestens der Wert der Variblen `DISABLED` auf den Wert `no` geändert wird. Außerdem sollte man einen Blick auf die `excludes.conf` Datei werfen, ob diese den eigenen Vorstellungen entspricht.
