@@ -7,7 +7,7 @@
 Den erzeugten Key in der Datei /etc/linuxmuster-borgbackup/common.conf als BORG_PASSPHRASE eintragen.
 
 ## Repo für den zu sichernden Server initialisieren
-`
+```
 borg init --encryption=repokey-blake2 ssh://borguser@10.17.100.42:22/~/borguser/servername/
 Enter new passphrase: 
 Enter same passphrase again: 
@@ -19,11 +19,11 @@ By default repositories initialized with this version will produce security
 errors if written to with an older version (up to and including Borg 1.0.8).
 
 If you want to use these older versions, you can disable the check by running:
-borg upgrade --disable-tam 'ssh://august@10.17.1.41:22/~/borgbackup/august'
+borg upgrade --disable-tam 'ssh://borguser@10.17.100.42:22/~/borguser/servername/'
 
 See https://borgbackup.readthedocs.io/en/stable/changes.html#pre-1-0-9-manifest-spoofing-vulnerability for details about the security implications.
 
 IMPORTANT: you will need both KEY AND PASSPHRASE to access this repo!
 Use "borg key export" to export the key, optionally in printable format.
 Write down the passphrase. Store both at safe place(s).
-`
+```
