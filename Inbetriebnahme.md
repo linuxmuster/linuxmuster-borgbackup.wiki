@@ -4,7 +4,7 @@
 
 ```pwgen -n 26 1```
 
-Das erzeugte Passwort in der Datei /etc/linuxmuster-borgbackup/common.conf als `BORG_PASSPHRASE` eintragen.
+Das erzeugte Passwort in der Datei `/etc/linuxmuster-borgbackup/common.conf` als `BORG_PASSPHRASE` eintragen.
 
 ## Repo für den zu sichernden Server initialisieren
 ```
