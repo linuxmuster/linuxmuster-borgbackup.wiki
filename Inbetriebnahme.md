@@ -34,3 +34,7 @@ borg key export ssh://borguser@10.17.100.42:22/~/borguser/servername/ servername
 ```
 
 Die Datei mit dem Key und das Passwort für das Repo müssen nun an sicherer Stelle (nicht auf den zu sichernden Server)  verwahrt werden. Im Alltagsbetrieb sind diese zwar nicht nötig, aber bei entsrechenden Szenarien ist es nicht ausgeschlossen, dass man die mal braucht.
+
+Repo in die Konfiguration eintragen
+
+Das Repo (`ssh://borguser@10.17.100.42:22/~/borguser/servername/`) muss jetzt noch in der Datei `/etc/linuxmuster-borgbackup/common.conf` als `REPOSITORY` eingetragen werden.
