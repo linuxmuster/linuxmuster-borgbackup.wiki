@@ -27,3 +27,10 @@ IMPORTANT: you will need both KEY AND PASSPHRASE to access this repo!
 Use "borg key export" to export the key, optionally in printable format.
 Write down the passphrase. Store both at safe place(s).
 ```
+
+Anschließend den Repo-Key exportieren:
+```
+borg key export ssh://borguser@10.17.100.42:22/~/borguser/servername/ servername.key
+```
+
+Die Datei mit dem Key und das Passwort für das Repo müssen nun an sicherer Stelle (nicht auf den zu sichernden Server)  verwahrt werden. Im Alltagsbetrieb sind diese zwar nicht nötig, aber bei entsrechenden Szenarien ist es nicht ausgeschlossen, dass man die mal braucht.
