@@ -49,6 +49,6 @@ Für jedes Set muss die darin enthaltende Datei backup.conf angepasst werden, in
 
 Nun kann man -- am besten in einer screen oder tmux Session -- mal das erste Backup laufen lassen:
 
-```linuxmuster-borgbackup -a backup``?
+```linuxmuster-borgbackup -a backup```
 
 Auf der Konsole kann man den Fortgang des Prozesses mitverfolgen, Dateien, die zu Beginn der Zeile ein `A` haben werden neu hinzugefügt, solche die ein `M` haben wurden seit dem letzten Backup geändert (das sollte beim ersten Backup nicht vorkommen...)
